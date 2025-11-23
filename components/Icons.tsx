@@ -1,0 +1,20 @@
+import React from 'react';
+import { LucideProps, Search, GraduationCap, Globe, MapPin, BookOpen, User, Link as LinkIcon, ArrowRight, Building2, Award, Calendar, Briefcase, Flag, ExternalLink, Download, CheckCircle2, Command } from 'lucide-react';
+
+export const SearchIcon = (props: LucideProps) => <Search {...props} />;
+export const CapIcon = (props: LucideProps) => <GraduationCap {...props} />;
+export const GlobeIcon = (props: LucideProps) => <Globe {...props} />;
+export const MapPinIcon = (props: LucideProps) => <MapPin {...props} />;
+export const BookIcon = (props: LucideProps) => <BookOpen {...props} />;
+export const UserIcon = (props: LucideProps) => <User {...props} />;
+export const LinkIconComp = (props: LucideProps) => <LinkIcon {...props} />;
+export const ArrowRightIcon = (props: LucideProps) => <ArrowRight {...props} />;
+export const BuildingIcon = (props: LucideProps) => <Building2 {...props} />;
+export const AwardIcon = (props: LucideProps) => <Award {...props} />;
+export const CalendarIcon = (props: LucideProps) => <Calendar {...props} />;
+export const BriefcaseIcon = (props: LucideProps) => <Briefcase {...props} />;
+export const FlagIcon = (props: LucideProps) => <Flag {...props} />;
+export const ExternalLinkIcon = (props: LucideProps) => <ExternalLink {...props} />;
+export const DownloadIcon = (props: LucideProps) => <Download {...props} />;
+export const CheckIcon = (props: LucideProps) => <CheckCircle2 {...props} />;
+export const CommandIcon = (props: LucideProps) => <Command {...props} />;
